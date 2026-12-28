@@ -4,3 +4,11 @@ backend/data/
 __pycache__/
 .pytest_cache/
 *.pyc
+
+# Local VPS runtime and private data
+.venv/
+**/.venv/
+data/
+backups/
+*.log
+*.pid
